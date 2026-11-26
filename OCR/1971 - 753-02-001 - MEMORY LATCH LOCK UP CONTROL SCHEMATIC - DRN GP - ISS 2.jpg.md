@@ -34,7 +34,7 @@ Faint schematic with transistor stages and latch matrix, title block at lower ri
 - **Closed boxes:** 100
 - **Wiring (first pass):** 153 connected wire groups from 1,582 runs
 
-Every curve, box, word and wire group: [1971 - 753-02-001 - MEMORY LATCH LOCK UP CONTROL SCHEMATIC - DRN GP - ISS 2 (traced).json](../SCHEMATICS/1971%20-%20753-02-001%20-%20MEMORY%20LATCH%20LOCK%20UP%20CONTROL%20SCHEMATIC%20-%20DRN%20GP%20-%20ISS%202%20(traced).json) (the CAD file: `1971 - 753-02-001 - MEMORY LATCH LOCK UP CONTROL SCHEMATIC - DRN GP - ISS 2 (traced).dxf`).
+Every curve, box, word and wire group: [1971 - 753-02-001 - MEMORY LATCH LOCK UP CONTROL SCHEMATIC - DRN GP - ISS 2 (traced).json](../SCHEMATICS/1971%20-%20753-02-001%20-%20MEMORY%20LATCH%20LOCK%20UP%20CONTROL%20SCHEMATIC%20-%20DRN%20GP%20-%20ISS%202%20%28traced%29.json) (the CAD file: `1971 - 753-02-001 - MEMORY LATCH LOCK UP CONTROL SCHEMATIC - DRN GP - ISS 2 (traced).dxf`).
 
 ## Full text
 

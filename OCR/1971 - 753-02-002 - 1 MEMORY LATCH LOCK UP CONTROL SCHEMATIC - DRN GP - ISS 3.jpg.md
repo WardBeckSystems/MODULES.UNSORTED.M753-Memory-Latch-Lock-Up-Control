@@ -35,7 +35,7 @@ Wiki page: [M753](../../../../PAGES/M753.md)
 - **Words (OCR):** 57 in 54 lines: 266tra · FZt · Cis · 2322 zi · e/v · 4400 · 68/6v · NOTES · 740@ · R40 · ATCh · 7402
 - **Wiring (first pass):** 139 connected wire groups from 1,017 runs; labelled ends: 388 mm → Ld, 3t, DATE; 138 mm → 2322 zi, Cis, e/v; 117 mm → DATE; 85 mm → 2322 zi, Cis, e/v; 25 mm → R40
 
-Every curve, box, word and wire group: [1971 - 753-02-002 - 1 MEMORY LATCH LOCK UP CONTROL SCHEMATIC - DRN GP - ISS 3 (traced).json](../SCHEMATICS/1971%20-%20753-02-002%20-%201%20MEMORY%20LATCH%20LOCK%20UP%20CONTROL%20SCHEMATIC%20-%20DRN%20GP%20-%20ISS%203%20(traced).json) (the CAD file: `1971 - 753-02-002 - 1 MEMORY LATCH LOCK UP CONTROL SCHEMATIC - DRN GP - ISS 3 (traced).dxf`).
+Every curve, box, word and wire group: [1971 - 753-02-002 - 1 MEMORY LATCH LOCK UP CONTROL SCHEMATIC - DRN GP - ISS 3 (traced).json](../SCHEMATICS/1971%20-%20753-02-002%20-%201%20MEMORY%20LATCH%20LOCK%20UP%20CONTROL%20SCHEMATIC%20-%20DRN%20GP%20-%20ISS%203%20%28traced%29.json) (the CAD file: `1971 - 753-02-002 - 1 MEMORY LATCH LOCK UP CONTROL SCHEMATIC - DRN GP - ISS 3 (traced).dxf`).
 
 ## Full text
 
